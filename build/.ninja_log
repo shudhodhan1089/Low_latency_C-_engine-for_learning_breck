@@ -1,0 +1,7 @@
+# ninja log v7
+1	493	1791267562382659016	CMakeFiles/trader_terminal.dir/tools/trader_terminal.cpp.o	e88bb238b51a2e9e
+0	495	1791267562382192936	CMakeFiles/exchange.dir/src/exchange_main.cpp.o	7cdeb35b5aabe436
+1	496	1791267562383074596	CMakeFiles/liquidity_bot.dir/tools/liquidity_bot.cpp.o	42054dff830948f
+495	537	1791267562876971542	src/exchange	b1f904e8b14b335f
+496	537	1791267562877601037	tools/liquidity_bot	29589ef4bb8e0204
+494	537	1791267562876057965	tools/trader_terminal	43d4b0da351a8933
